@@ -4,5 +4,5 @@ Abel :
 Franck :
 - A new Jacoco fix had to be added to build.gradle because it wasn't working anymore for some reason, but it now works correctly.
 
-Matthieu
+Matthieu:
 - Finishing the settings took a bit longer than expected. And was lost in researching how to authenticate with google and its relationship with firebase, but I think I found a good guide online
