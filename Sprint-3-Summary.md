@@ -6,3 +6,6 @@ Franck :
 
 Matthieu:
 - Finishing the settings took a bit longer than expected. And was lost in researching how to authenticate with google and its relationship with firebase, but I think I found a good guide online
+
+Baptiste:
+- Thought that handling an image database would be similar to the "classic" database, but in fact it took way more time...
