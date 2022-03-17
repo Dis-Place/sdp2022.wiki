@@ -1,2 +1,0 @@
-Matthieu
-* Finishing the settings took a bit longer than expected. And was lost in researching how to authenticate with google and its relationship with firebase, but I think I found a good guide online
