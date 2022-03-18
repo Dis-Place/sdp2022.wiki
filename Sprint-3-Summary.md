@@ -1,3 +1,6 @@
+General:
+- Better coordination in the team this week. We had less problems merging. Having a stand up meeting on monday is a good idea, and trying to do it on wednesday next week may be a nice idea.
+
 Abel :
 - The only problem encountered would be that we maybe lack a more general vision of the program, and we need to do global design decisions
 
