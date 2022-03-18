@@ -12,3 +12,6 @@ Baptiste:
 
 Léo:
 - Things went smoothly aside from a few issues with the tests and cirrus. A bit bothered by some bugs with GPS on emulator (that do not appear when using the app on my phone)
+
+Antoine:
+-Things went smoothly except from some resolved issues with the tests.
