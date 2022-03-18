@@ -9,3 +9,6 @@ Matthieu:
 
 Baptiste:
 - Thought that handling an image database would be similar to the "classic" database, but in fact it took way more time...
+
+Léo:
+- Things went smoothly aside from a few issues with the tests and cirrus. A bit bothered by some bugs with GPS on emulator (that do not appear when using the app on my phone)
