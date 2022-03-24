@@ -6,7 +6,7 @@ Asynchonicity gave me some problems but everything went fine.
 
 Franck :
 
-Everything went smoothly.
+Everything went smoothly, no major problems.
 
 Léo:
 
