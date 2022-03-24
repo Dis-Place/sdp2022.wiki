@@ -15,5 +15,6 @@ Everything worked as expected and my big task was done in the right amount on ti
 Antoine:
 
 Matthieu:
+Spend a lot of time on research, the coding part time was ok, testing is harder than expected, insufficient code coverage.
 
 Baptiste:
