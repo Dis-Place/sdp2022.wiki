@@ -1,8 +1,8 @@
-** General Summary : **
+**General Summary :**
 
 Overall, most of the team managed to do their tasks while only facing minor technical problems. Small misunderstandings and late starts on some tasks slightly hindered our coordination and slowed down our progress.
 
-** Individual Summaries and Impressions :**
+**Individual Summaries and Impressions :**
 
 ** Abel : **
 
