@@ -25,4 +25,5 @@ I had some problems with testing due to the database. There also were some time 
 Spent a lot of time on research, the coding part time was ok, testing is harder than expected, insufficient code coverage.
 
 **Baptiste :**
+
 A better week in term of time estimate. A big of lost time because of Cirrus, but it was not a big deal.
