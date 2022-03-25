@@ -14,7 +14,7 @@ Everything went smoothly, no major problems.
 
 **Léo :**
 
-Everything worked as expected and my big task was done in the right amount on time. I lost some time on my second task, mainly because of testing inconsistencies.
+Everything worked as expected and my big task was done in the right amount on time. I lost some time on my second task, mainly because of test inconsistencies.
 
 **Antoine :**
 
@@ -22,7 +22,7 @@ I had some problems with testing due to the database. There also were some time 
 
 **Matthieu :**
 
-Spent a lot of time on research, the coding part time was ok, testing is harder than expected, insufficient code coverage.
+I spent a lot of time on research, the coding part time was ok, testing is harder than expected, insufficient code coverage.
 
 **Baptiste :**
 
