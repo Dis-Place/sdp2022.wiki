@@ -22,7 +22,7 @@ I had some problems with testing due to the database. There also were some time 
 
 **Matthieu :**
 
-I spent a lot of time on research, the coding part time was ok, hard to write tests, insufficient code coverage.
+I spent a lot of time on research, the coding part time was ok, hard to write tests, insufficient code coverage. unable to merge 
 
 **Baptiste :**
 
