@@ -14,7 +14,7 @@ Everything went smoothly, no major problems.
 
 **Léo :**
 
-Everything worked as expected and my big task was done in the right amount on time. I lost some time on my second task, mainly because of test inconsistencies.
+Everything worked as expected and my big task (easing communication of user input through MapViewManager) was done in the expected amount on time. I lost some time on my second task (gps position overlay), mainly because of test inconsistencies.
 
 **Antoine :**
 
