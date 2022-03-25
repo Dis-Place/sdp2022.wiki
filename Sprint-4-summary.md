@@ -1,26 +1,28 @@
-General Summary :
+** General Summary : **
 
 Overall, most of the team managed to do their tasks while only facing minor technical problems. Small misunderstandings and late starts on some tasks slightly hindered our coordination and slowed down our progress.
 
-Abel : 
+** Individual Summaries and Impressions :**
+
+** Abel : **
 
 Asynchonicity gave me some problems but everything went fine.
 
-Franck :
+** Franck : **
 
 Everything went smoothly, no major problems.
 
-Léo:
+** Léo : **
 
 Everything worked as expected and my big task was done in the right amount on time. I lost some time on my second task, mainly because of testing inconsistencies.
 
-Antoine:
+** Antoine :**
 
 I had some problems with testing due to the database. There also were some time coordination issues due to my tasks being dependent on some other tasks belonging to my team mates. In addition, some problems with git further slowed down my progress.
 
-Matthieu:
+** Matthieu :**
 
 Spent a lot of time on research, the coding part time was ok, testing is harder than expected, insufficient code coverage.
 
-Baptiste:
+** Baptiste :**
 A better week in term of time estimate. A big of lost time because of Cirrus, but it was not a big deal.
