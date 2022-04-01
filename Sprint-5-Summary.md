@@ -1,3 +1,6 @@
+General comment : 
+Globally, every thing went well this week except for some testing and the underestimation of the time needed to understand and use some new concepts.
+
 Abel : 
 No special problems encountered during this sprint. Match Making still needs some refactoring to make it simpler to understand.
 
