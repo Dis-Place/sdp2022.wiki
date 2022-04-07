@@ -4,6 +4,7 @@ Everything went smoothly.
 Franck : 
 
 Matthieu : 
+Some merging issues but managed to solved them. No other problems 
 
 Baptiste : 
 
