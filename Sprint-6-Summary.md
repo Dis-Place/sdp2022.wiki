@@ -17,3 +17,4 @@ Antoine : Some merging problem as well as testing complexity but all in all it w
 
 
 Team : 
+Aside from our general merging problems, due to our tasks becoming more and more interdependent, everything went as expected.
