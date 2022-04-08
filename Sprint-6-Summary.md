@@ -2,6 +2,7 @@ Abel :
 Everything went smoothly.
 
 Franck : 
+Had a rough week which forced me to start working on SDP really late, but except for that everything went pretty smoothly.
 
 Matthieu : 
 Some merging issues but managed to solved them. No other problems 
