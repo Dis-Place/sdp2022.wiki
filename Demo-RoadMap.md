@@ -1,5 +1,5 @@
 Introduction : 
-Always that you go outside you are annoyed by the lack of activity or fun. Then DisPlace is exactly for you, it is the perfect excuse to go have fun outside alone or with friends.
+Anytime that you go outside you are annoyed by the lack of activity or fun. Then DisPlace is exactly for you, it is the perfect excuse to go have fun outside alone or with friends.
 
 Story 1 : I want to go play with someone
 Action 1 : login -> main menu -> match making -> play -> lose -> go back to main menu
