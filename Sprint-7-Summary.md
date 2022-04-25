@@ -11,4 +11,5 @@ Matthieu
 
 Antoine : Everything went fine, no particular problem this week.
 
-General
+General :
+The implementation of some functionalities, in particular with the cache and the offline mode broke momentarily the login screen, which makes it impossible to login with Google, we can only access the application as a guest. This should be fixed in the next sprint, it's only a matter of finishing the offline cache.
