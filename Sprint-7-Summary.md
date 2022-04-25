@@ -9,6 +9,6 @@ Everything went fine, I encountered some tedious bugs with the gps but still man
 
 Matthieu
 
-Antoine
+Antoine : Everything went fine, no particular problem this week.
 
 General
