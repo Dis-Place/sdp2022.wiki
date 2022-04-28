@@ -1,0 +1,1 @@
+- Baptiste : Everything went well, I found a smooth way to cache data 😀 
