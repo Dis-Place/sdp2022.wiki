@@ -1,0 +1,7 @@
+- Baptiste : 
+- Antoine :
+- Abel :
+- Franck :
+- Léo : Overall I managed to do my tasks, but rebuilding our database abstraction and implementing a mock database was harder than I initially thought. My other task, sending invites after scanning the QR code was very straight forward thanks to my team mates work.
+- Matthieu : 
+- Global summary :
