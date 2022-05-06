@@ -4,4 +4,4 @@
 - Franck : Everything went kind of smoothly, except for the fact that my other minor task was totally dependent on another task, so in terms of organization it was a bit complicated, but nothing major.
 - Léo : Overall I managed to do my tasks, but rebuilding our database abstraction and implementing a mock database was harder than I initially thought. My other task, sending invites after scanning the QR code was very straight forward thanks to my team mates work.
 - Matthieu : Did not test my part as much as I wanted but should be better now that Leo coded a mock database. Otherwise finishing my task was fine.
-- Global summary : We manage to do the destabilization tasks and the rest. The destabilization tasks did not take that much time so we also manage to get a lot of other tasks done.
+- Global summary : We managed to do the destabilization tasks and the rest. The destabilization tasks did not take that much time so we also manage to get a lot of other tasks done.
