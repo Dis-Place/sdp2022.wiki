@@ -1,4 +1,4 @@
-- Baptiste : Struggled a bit with git as I started working without internet connectivity and saved only a fraction of all files I modified, so that wasn't very optimal. 
+- Baptiste : Struggled a bit with git as I started working without internet connectivity and saved only a fraction of all files I modified, so that wasn't very optimal. The main problem is that since I don't have a NASA PC, I cannot test properly my code, which is problematic
 - Antoine : Every thing went well this week.
 - Abel : The QR code was as hard as expected. It did not give much trouble aside from automatic testing, the libraries were very useful.
 - Franck : Everything went kind of smoothly, except for the fact that my other minor task was totally dependent on another task, so in terms of organization it was a bit complicated, but nothing major.
