@@ -1,5 +1,5 @@
 - Baptiste : Struggled a bit with git as I started working without internet connectivity and saved only a fraction of all files I modified, so that wasn't very optimal. 
-- Antoine :
+- Antoine : Every thing went well this week.
 - Abel : The QR code was as hard as expected. It did not give much trouble aside from automatic testing, the libraries were very useful.
 - Franck :
 - Léo : Overall I managed to do my tasks, but rebuilding our database abstraction and implementing a mock database was harder than I initially thought. My other task, sending invites after scanning the QR code was very straight forward thanks to my team mates work.
