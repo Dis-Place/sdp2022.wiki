@@ -1,4 +1,4 @@
-- Baptiste : 
+- Baptiste : Struggled a bit with git as I started working without internet connectivity and saved only a fraction of all files I modified, so that wasn't very optimal. 
 - Antoine :
 - Abel : The QR code was as hard as expected. It did not give much trouble aside from automatic testing, the libraries were very useful.
 - Franck :
