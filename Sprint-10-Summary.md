@@ -1,3 +1,3 @@
 Abel : No problems encountered. Everything went as smoothly as it could.
 
-Baptiste : Despite a little bug and some implementation choice problems, everything went smoothly !
+Baptiste : I lost quite some time with a test, not being able to run tests is bad for mental health.
