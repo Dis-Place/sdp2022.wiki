@@ -10,4 +10,4 @@
 
 - Léo : 
 
-- Baptiste : 
+- Baptiste : No big problems despite losing quite some time with Cirrus which was overwhelmed (Task was basically queued for ~30 min and then I relaunched it).
