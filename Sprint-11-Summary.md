@@ -1,6 +1,6 @@
 - Team : 
 
-- Matthieu :
+- Matthieu : Making the the friend part of the app more adaptive took more time than expected, thus the refactoring is not done yet, and tests with the database are harder than expected.
 
 - Antoine : 
 
