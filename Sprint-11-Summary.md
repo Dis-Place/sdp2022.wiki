@@ -4,7 +4,7 @@
 
 - Antoine : No problem, every thing went well.
 
-- Franck : 
+- Franck : No major problems this week.
 
 - Abel : No big problems. Some refactoring caused bugs due to some incoherence, but I managed to solve them
 
